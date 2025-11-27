@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Normalize -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- FontAwsesome Libarary -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="css/style.css">
+    <title>Dashboard</title>
+</head>
+<body>
+    <div class="dashboard">
+        <header class="flex">
+            <div>
+                <input type="text" placeholder="Type A Keyword"/>
+                <i class="fa fa-search"></i>
+            </div>
+            <div>
+                <span><i class="far fa-bell"></i></span>
+                <img src="imgs/avatar-03.png" alt="">
+            </div>
+        </header>
+        <div class="sidebar">
+            <h2>Madyon <i></i> </h2>
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i>Dashboard</a></li>
+                <li><a href="settings.html"><i class="fa fa-cog"></i> Settings</a></li>
+                <li><a href="profile.html"><i class="fa fa-user"></i> Profile</a></li>
+                <li><a href="projects.html"><i class="fa fa-hand-paper"></i> Projects</a></li>
+                <li><a href="courses.html"><i class="fa fa-laptop"></i> Courses</a></li>
+                <li><a href="files.html"><i class="fa fa-file"></i> Files</a></li>
+                <li><a href="plans.html"><i class="fa fa-tag"></i> Plans</a></li>
+            </ul>
+        </div>
+        <section class="main">
+            <h1>Dashboard
+                <span></span>
+            </h1>
+            <div class="settings grid">
+                <div class="box site">
+                    <div class="head">
+                        <h3>Site Control</h3>
+                        <p>Control The Website If Three Is Maintenance</p>
+                    </div>
+                    <div class="body flex">
+                        <div class="text">
+                            <h4>Website Control</h4>
+                            <p>Open/Close Website And Type The Reason</p>
+                        </div>
+                        <span><i class="fa fa-check-circle"></i></span>
+                    </div>
+                    <textarea placeholder="Close Message Content"></textarea>
+                </div>
+                <div class="box info">
+                    <div class="head">
+                        <h3>General Info</h3>
+                        <p>General Information About Your Account</p>
+                    </div>
+                    <form>
+                        <label>First Name</label>
+                        <input type="text" placeholder="First Name">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Last Name">
+                        <label>Email</label>
+                        <input type="email" placeholder="o@nn.sa">
+                        <span>Change</span>
+                    </form>
+                </div>
+                <div class="box security">
+                    <div class="head">
+                        <h3>Security Info</h3>
+                        <p>Security Information About Your Account</p>
+                    </div>
+                    <div class="content">
+                        <div class="pass flex">
+                            <div class="text">
+                                <h4>Password</h4>
+                                <p>Last Change On 25/10/2021</p>
+                            </div>
+                            <span>Change</span>
+                        </div>
+                        <div class="authentication flex">
+                            <div class="text">
+                                <h4>Two-Factor Authentication</h4>
+                                <p>Enable/Disable The Feature</p>
+                            </div>
+                            <span><i class="fa fa-check-circle"></i></span>
+                        </div>
+                        <div class="device flex">
+                            <div class="text">
+                                <h4>Devices</h4>
+                                <p>Check The Login Devices List</p>
+                            </div>
+                            <span>Devices</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="box social">
+                    <div class="head">
+                        <h3>Social Info</h3>
+                        <p>Social Media Information</p>
+                    </div>
+                    <div class="content">
+                        <div class="twitter flex">
+                            <i class="fab fa-twitter"></i>
+                            <p>Twitter Username</p>
+                        </div>
+                        <div class="facebook flex">
+                            <i class="fab fa-facebook"></i>
+                            <p>Facebook Username</p>
+                        </div>
+                        <div class="linkedin flex">
+                            <i class="fab fa-linkedin"></i>
+                            <p>Linkedin Username</p>
+                        </div>
+                        <div class="youtube flex">
+                            <i class="fab fa-youtube"></i>
+                            <p>Youtube Username</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="box widgets">
+                    <div class="head">
+                        <h3>Widgets Control</h3>
+                        <p>Show/Hide Widgets</p>
+                    </div>
+                    <div class="content">
+                        <div>
+                            <i class="fa fa-check"></i> Quick Draft
+                        </div>
+                        <div>
+                            <i class="fa fa-check"></i> Yearly Targets
+                        </div>
+                        <div>
+                            <i class="fa fa-check"></i> Tickets Statistics
+                        </div>
+                        <div>
+                            <i class="fa fa-check"></i> Latest News
+                        </div>
+                        <div>
+                            <i class="fa fa-check"></i> Latest Tasks
+                        </div>
+                        <div>
+                            <i class="fa fa-check"></i> Top Search Items
+                        </div>
+                    </div>
+                </div>
+                <div class="box backup">
+                    <div class="head">
+                        <h3>Backup Manager</h3>
+                        <p>Control Backup Time And Location</p>
+                    </div>
+                    <div class="content">
+                        <div class="time">
+                         <p>Daily</p>
+                         <p>Weekly</p>
+                         <p>Monthly</p>
+                        </div>
+                        <div class="type flex">
+                            <div>
+                                <i class="fa fa-share"></i>
+                                <span>Megaman</span>
+                            </div>
+                            <div>
+                                <i class="fa fa-share"></i>
+                                <span>Zero</span>
+                            </div>
+                            <div>
+                                <i class="fa fa-share"></i>
+                                <span>Sigma</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
